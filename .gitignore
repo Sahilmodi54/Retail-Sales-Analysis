@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated analysis outputs (the raw synthetic sample is intentionally tracked)
+data/cleaned_retail_sales.csv
+data/summaries/*.csv
+output/charts/*.png
+
+# Local assistant/model data
+.chroma/
+vector_store/
+uploads/
+
+# Expo development-only instructions and local editor plugins
+web/AGENTS.md
+web/.claude/
+web/node_modules/
+web/dist/
+web/.expo/
+web/.metro-health-check*
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
